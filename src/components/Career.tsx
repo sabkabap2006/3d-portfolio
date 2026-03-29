@@ -15,43 +15,50 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Intern</h4>
+                <h5>InLighnX Global Pvt Ltd</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Sep 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Worked on real-world projects, applying modern web development stacks and problem solving.
+              (Nov 2025)
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>CSE B.Tech</h4>
+                <h5>Meghnad Saha Institute of Technology</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2025-29</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Pursuing Bachelor of Technology in Computer Science and Engineering.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Class XII (CBSE)</h4>
+                <h5>School</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed Higher Secondary Education with 70%.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Class X (CBSE)</h4>
+                <h5>School</h5>
+              </div>
+              <h3>2023</h3>
+            </div>
+            <p>
+              Completed Secondary Education with an outstanding 91.4%.
             </p>
           </div>
         </div>
