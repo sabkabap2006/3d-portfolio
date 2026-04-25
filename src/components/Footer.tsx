@@ -17,7 +17,7 @@ const Footer = () => {
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="grid lg:grid-cols-12 gap-12 mb-16">
           <div className="lg:col-span-5">
-            <a href="/" className="text-white text-3xl font-medium tracking-tight inline-block mb-8">Growaz<span className="text-[#ff8a4c]">.</span></a>
+            <a href="/" className="text-white text-3xl font-medium tracking-tight inline-block mb-8">Anuska sahana<span className="text-[#ff8a4c]">.</span></a>
             <h4 className="text-2xl lg:text-3xl font-medium text-white mb-3">Join our Newsletter!</h4>
             <p className="text-white/55 text-sm mb-6 max-w-md">Join our mailing list today and be the first to hear about our latest updates!</p>
             <form onSubmit={onSub} className="flex items-center gap-3 max-w-md">
@@ -49,15 +49,15 @@ const Footer = () => {
           <div className="lg:col-span-3">
             <h5 className="text-white/55 text-xs uppercase tracking-widest mb-5">Contact</h5>
             <ul className="space-y-4 text-sm text-white/85">
-              <li className="flex items-start gap-3"><Mail className="w-4 h-4 text-[#ff8a4c] mt-0.5" /><div><p className="text-white/55 text-xs">Email</p><a href="mailto:support@flownix.co" className="hover:text-[#ff8a4c]">support@flownix.co</a></div></li>
-              <li className="flex items-start gap-3"><Phone className="w-4 h-4 text-[#ff8a4c] mt-0.5" /><div><p className="text-white/55 text-xs">Sales</p><a href="tel:+1200045612" className="hover:text-[#ff8a4c]">+12 000 456 12</a></div></li>
-              <li className="flex items-start gap-3"><MapPin className="w-4 h-4 text-[#ff8a4c] mt-0.5" /><div><p className="text-white/55 text-xs">Visit</p>A/12, House street, Dubai</div></li>
+              <li className="flex items-start gap-3"><Mail className="w-4 h-4 text-[#ff8a4c] mt-0.5" /><div><p className="text-white/55 text-xs">Email</p><a href="mailto:anuskasahana.Sdm@gmail.com" className="hover:text-[#ff8a4c]">anuskasahana.Sdm@gmail.com</a></div></li>
+              <li className="flex items-start gap-3"><Phone className="w-4 h-4 text-[#ff8a4c] mt-0.5" /><div><p className="text-white/55 text-xs">Sales</p><a href="tel:7384641581" className="hover:text-[#ff8a4c]">7384641581</a></div></li>
+              <li className="flex items-start gap-3"><MapPin className="w-4 h-4 text-[#ff8a4c] mt-0.5" /><div><p className="text-white/55 text-xs">Visit</p>shapoorji sukhobrishti complex</div></li>
             </ul>
           </div>
         </div>
 
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-white/45 text-xs text-center">© Copyright 2025 | Design & Developed By <span className="text-white/70">Flownix</span> - <span className="text-white/70">License</span> | Powered By <span className="text-white/70">Webflow</span></p>
+          <p className="text-white/45 text-xs text-center">© Copyright 2025 | Design & Developed By <span className="text-white/70">Anuska sahana</span> - <span className="text-white/70">License</span> | Powered By <span className="text-white/70">Webflow</span></p>
         </div>
       </div>
     </footer>

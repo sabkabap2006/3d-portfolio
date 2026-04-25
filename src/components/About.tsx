@@ -5,9 +5,9 @@ const About = () => {
   return (
     <section className="relative py-24">
       <div className="max-w-[1100px] mx-auto px-6 lg:px-10 text-center">
-        <p className="text-white/60 text-sm mb-6 tracking-wide">About Growaz</p>
+        <p className="text-white/60 text-sm mb-6 tracking-wide">About Anuska sahana</p>
         <p className="text-2xl md:text-3xl lg:text-[36px] leading-[1.4] text-white/95 font-light">
-          Growaz is not just another design agency it’s a creative and also innovative to helping businesses amplify their growth through exceptional design solutions. At Growaz, the mission is clear to <span className="text-white">craft designs that are stunning but also strategically aligned with the goals and values of our team and clients</span>
+          Anuska sahana is not just another design agency it’s a creative and also innovative to helping businesses amplify their growth through exceptional design solutions. At Anuska sahana, the mission is clear to <span className="text-white">craft designs that are stunning but also strategically aligned with the goals and values of our team and clients</span>
         </p>
         <div className="flex justify-center mt-12">
           <a href="#" className="btn-orange-outline">

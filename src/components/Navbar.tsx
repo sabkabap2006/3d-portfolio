@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { ShoppingBag, ChevronDown, Menu, X } from 'lucide-react';
 
 const Navbar = () => {
@@ -16,7 +16,7 @@ const Navbar = () => {
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'backdrop-blur-md bg-black/40' : 'bg-transparent'}`}>
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10 py-5 flex items-center justify-between">
-        <a href="/" className="text-white text-2xl font-medium tracking-tight">Growaz<span className="text-[#ff8a4c]">.</span></a>
+        <a href="/" className="text-white text-2xl font-medium tracking-tight">Anuska sahana<span className="text-[#ff8a4c]">.</span></a>
         <nav className="hidden lg:flex items-center gap-10">
           {links.map((l) => (
             <a key={l} href="#" className="text-sm text-white/85 hover:text-white transition-colors flex items-center gap-1">
