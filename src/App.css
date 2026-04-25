@@ -1,28 +1,126 @@
-.section-container {
-  width: 1300px;
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+.App { background-color: #0a0a0a; min-height: 100vh; overflow-x: hidden; }
+
+body {
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #0a0a0a;
+    color: #ffffff;
 }
-.title,
-.para {
-  font-kerning: none;
-  -webkit-text-rendering: optimizeSpeed;
-  text-rendering: optimizeSpeed;
-  -webkit-transform: translateZ(0);
-  transform: translateZ(0);
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
 }
-@media only screen and (max-width: 1600px) {
-  .section-container {
-    width: 1200px;
-    max-width: calc(100% - 160px);
-  }
+
+.font-serif-italic {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-weight: 400;
 }
-@media only screen and (max-width: 1400px) {
-  .section-container {
-    width: 900px;
-  }
+
+.gradient-peach-text {
+    background: linear-gradient(180deg, #ffe8d6 0%, #f5b896 40%, #d88f6a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
 }
-@media only screen and (max-width: 900px) {
-  .section-container {
-    width: 500px;
-    max-width: var(--cWidth);
-  }
+
+.glow-bottom {
+    background: radial-gradient(ellipse at 50% 100%, rgba(255, 122, 60, 0.35) 0%, rgba(255, 122, 60, 0.08) 30%, transparent 60%);
+}
+
+.glow-top {
+    background: radial-gradient(ellipse at 50% 0%, rgba(255, 122, 60, 0.18) 0%, transparent 50%);
+}
+
+.btn-orange {
+    background: linear-gradient(180deg, #ff8a4c 0%, #f56522 100%);
+    color: #fff;
+    border-radius: 9999px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 8px 30px rgba(255, 122, 60, 0.25), inset 0 1px 0 rgba(255,255,255,0.25);
+}
+.btn-orange:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(255, 122, 60, 0.45), inset 0 1px 0 rgba(255,255,255,0.3);
+}
+
+.btn-orange-outline {
+    border: 1px dashed rgba(255, 138, 76, 0.5);
+    border-radius: 9999px;
+    padding: 6px;
+    display: inline-block;
+    transition: border-color 0.25s ease;
+}
+.btn-orange-outline:hover {
+    border-color: rgba(255, 138, 76, 1);
+}
+
+.dashed-border {
+    border: 1px dashed rgba(255, 138, 76, 0.45);
+    position: relative;
+}
+.dashed-border::before, .dashed-border::after {
+    content: '';
+    position: absolute;
+    width: 8px; height: 8px;
+    background: #ff8a4c;
+    border-radius: 1px;
+}
+.dashed-border::before { top: -4px; left: -4px; }
+.dashed-border::after { bottom: -4px; right: -4px; }
+.dashed-border .corner-tl, .dashed-border .corner-tr, .dashed-border .corner-bl, .dashed-border .corner-br {
+    position: absolute;
+    width: 8px; height: 8px;
+    background: #ff8a4c;
+    border-radius: 1px;
+}
+.dashed-border .corner-tr { top: -4px; right: -4px; }
+.dashed-border .corner-bl { bottom: -4px; left: -4px; }
+
+.scroll-marquee {
+    display: flex;
+    width: max-content;
+    animation: scroll-x 35s linear infinite;
+}
+@keyframes scroll-x {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.card-dark {
+    background: linear-gradient(180deg, #141414 0%, #0e0e0e 100%);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 22px;
+}
+
+.tag-pill {
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 9999px;
+    padding: 8px 16px;
+    font-size: 13px;
+    color: #fff;
+    background: rgba(255,255,255,0.02);
+    transition: background 0.25s ease, border-color 0.25s ease;
+}
+.tag-pill:hover { background: rgba(255,255,255,0.06); border-color: rgba(255,138,76,0.5); }
+
+.input-line {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+    color: #fff;
+    padding: 14px 0;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.25s ease;
+}
+.input-line:focus { border-color: #ff8a4c; }
+
+@theme {
+  --radius: 0.5rem;
 }

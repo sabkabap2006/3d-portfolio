@@ -1,34 +1,42 @@
 import { PropsWithChildren } from "react";
 import "./styles/Landing.css";
+import { FiArrowUpRight } from "react-icons/fi";
 
 const Landing = ({ children }: PropsWithChildren) => {
   return (
-    <>
-      <div className="landing-section" id="landingDiv">
-        <div className="landing-container">
-          <div className="landing-intro">
-            <h2>Hello! I'm</h2>
-            <h1>
-              SAYANTAN
-              <br />
-              <span>PAL</span>
+    <section className="landing-section" id="landingDiv">
+      <div className="landing-glow"></div>
+      <div className="landing-container">
+        <div className="hero-content">
+          <div className="hero-badge">
+            <span className="badge-dot"></span>
+            Creative Studio
+          </div>
+          <div className="hero-frame-container">
+            <div className="hero-frame"></div>
+            <h1 className="hero-title">
+              Designing <br />
+              <span className="text-gradient">Digital</span> <i className="script-font">futures</i>
             </h1>
           </div>
-          <div className="landing-info">
-            <h3>A Creative</h3>
-            <h2 className="landing-info-h2">
-              <div className="landing-h2-1">Designer</div>
-              <div className="landing-h2-2">Developer</div>
-            </h2>
-            <h2>
-              <div className="landing-h2-info">Developer</div>
-              <div className="landing-h2-info-1">Designer</div>
-            </h2>
+          <p className="hero-description">
+            Transforming your ideas into digital reality. We design and build seamless digital experiences that inspire and scale with your business.
+          </p>
+          <div className="hero-actions">
+            <button className="btn-primary">
+              Get started <FiArrowUpRight />
+            </button>
+            <div className="hero-scroll">
+              <div className="scroll-mouse">
+                <div className="scroll-dot"></div>
+              </div>
+              <span>Scroll to explore</span>
+            </div>
           </div>
         </div>
-        {children}
       </div>
-    </>
+      {children}
+    </section>
   );
 };
 

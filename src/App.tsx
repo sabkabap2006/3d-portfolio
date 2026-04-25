@@ -1,24 +1,45 @@
-import { lazy, Suspense } from "react";
-import "./App.css";
 
-const CharacterModel = lazy(() => import("./components/Character"));
-const MainContainer = lazy(() => import("./components/MainContainer"));
-import { LoadingProvider } from "./context/LoadingProvider";
+import './App.css';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Stats from './components/Stats';
+import About from './components/About';
+import Services from './components/Services';
+import Showcase from './components/Showcase';
+import Clients from './components/Clients';
+import Blog from './components/Blog';
+import Testimonials from './components/Testimonials';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
-const App = () => {
+const Home = () => (
+  <div className="bg-[#0a0a0a] text-white">
+    <Navbar />
+    <Hero />
+    <Stats />
+    <About />
+    <Services />
+    <Showcase />
+    <Clients />
+    <Blog />
+    <Testimonials />
+    <Contact />
+    <Footer />
+  </div>
+);
+
+function App() {
   return (
-    <>
-      <LoadingProvider>
-        <Suspense>
-          <MainContainer>
-            <Suspense>
-              <CharacterModel />
-            </Suspense>
-          </MainContainer>
-        </Suspense>
-      </LoadingProvider>
-    </>
+    <div className="App">
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/home" element={<Home />} />
+        </Routes>
+      </BrowserRouter>
+    </div>
   );
-};
+}
 
 export default App;

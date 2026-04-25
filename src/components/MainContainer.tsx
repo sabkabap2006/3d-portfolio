@@ -1,6 +1,5 @@
 import { lazy, PropsWithChildren, Suspense, useEffect, useState } from "react";
 import About from "./About";
-import Career from "./Career";
 import Contact from "./Contact";
 import Cursor from "./Cursor";
 import Landing from "./Landing";
@@ -8,6 +7,11 @@ import Navbar from "./Navbar";
 import SocialIcons from "./SocialIcons";
 import WhatIDo from "./WhatIDo";
 import Work from "./Work";
+import Stats from "./Stats";
+import Clients from "./Clients";
+import Blog from "./Blog";
+import Professionalism from "./Professionalism";
+import Footer from "./Footer";
 import setSplitText from "./utils/splitText";
 
 const TechStack = lazy(() => import("./TechStack"));
@@ -39,16 +43,20 @@ const MainContainer = ({ children }: PropsWithChildren) => {
         <div id="smooth-content">
           <div className="container-main">
             <Landing>{!isDesktopView && children}</Landing>
+            <Stats />
             <About />
             <WhatIDo />
-            <Career />
             <Work />
+            <Clients />
+            <Blog />
+            <Professionalism />
             {isDesktopView && (
               <Suspense fallback={<div>Loading....</div>}>
                 <TechStack />
               </Suspense>
             )}
             <Contact />
+            <Footer />
           </div>
         </div>
       </div>
